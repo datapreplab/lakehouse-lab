@@ -78,4 +78,15 @@ domains are part of the certification package in [Learning Hub](https://www.data
 | --- | --- | --- |
 | Developing Code for Data Processing using Python and SQL | Unit-tested transformations, UDFs, incremental Delta streams, watermarks and AUTO CDC | [01-code](certifications/data-engineer-professional/01-code.ipynb) |
 
+## Certification labs: Machine Learning Associate
+
+The free lab for the Databricks Certified Machine Learning Associate exam. It runs in Databricks Free Edition on
+serverless compute (it installs MLflow and scikit-learn in its first cell) and creates everything in the
+`workspace.mla_lab` schema. The labs for the other three exam domains are part of the certification package in
+[Learning Hub](https://www.datapreplab.com/hub#certifications/ml-associate).
+
+| Exam domain | What you practise | Notebook |
+| --- | --- | --- |
+| Databricks Machine Learning | MLflow tracking, finding the best run, Unity Catalog models and aliases, feature tables | [01-platform](certifications/ml-associate/01-platform.ipynb) |
+
 Independent study resource. Not affiliated with or endorsed by Databricks.
