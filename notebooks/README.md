@@ -68,4 +68,14 @@ job and a bundle in your workspace and include clean-up steps; part of Lab 5 run
 | Troubleshooting, Monitoring, and Optimization | Skew and salting, broadcast joins, OPTIMIZE, liquid clustering and job history | [06-troubleshoot](certifications/data-engineer-associate/06-troubleshoot.ipynb) |
 | Governance and Security | Privileges, row filters, column masks, ownership and lineage in Unity Catalog | [07-governance](certifications/data-engineer-associate/07-governance.ipynb) |
 
+## Certification labs: Data Engineer Professional
+
+The free lab for the Databricks Certified Data Engineer Professional exam. It runs in Databricks Free Edition on
+serverless compute and creates everything in the `workspace.dep_lab` schema. The labs for the other eight exam
+domains are part of the certification package in [Learning Hub](https://www.datapreplab.com/hub#certifications/data-engineer-professional).
+
+| Exam domain | What you practise | Notebook |
+| --- | --- | --- |
+| Developing Code for Data Processing using Python and SQL | Unit-tested transformations, UDFs, incremental Delta streams, watermarks and AUTO CDC | [01-code](certifications/data-engineer-professional/01-code.ipynb) |
+
 Independent study resource. Not affiliated with or endorsed by Databricks.
