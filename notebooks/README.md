@@ -72,6 +72,17 @@ domains are part of the certification package in [Learning Hub](https://www.data
 | --- | --- | --- |
 | Developing Code for Data Processing using Python and SQL | Unit-tested transformations, UDFs, incremental Delta streams, watermarks and AUTO CDC | [01-code](certifications/data-engineer-professional/01-code.ipynb) |
 
+## Certification labs: Generative AI Engineer Associate
+
+The free lab for the Databricks Certified Generative AI Engineer Associate exam. It runs in Databricks Free Edition
+on serverless compute, needs no model endpoint or API key, and creates everything in the `workspace.gen_lab`
+schema. The labs for the other five exam domains are part of the certification package in
+[Learning Hub](https://www.datapreplab.com/hub#certifications/genai-engineer-associate).
+
+| Exam domain | What you practise | Notebook |
+| --- | --- | --- |
+| Design Applications | Routing requests to retrieval, live lookups or SQL; evidence-first prompts; response contracts and abstention | [01-design](certifications/genai-engineer-associate/01-design.ipynb) |
+
 ## Certification labs: Machine Learning Associate
 
 The free lab for the Databricks Certified Machine Learning Associate exam. It runs in Databricks Free Edition on
